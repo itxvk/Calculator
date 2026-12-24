@@ -63,6 +63,13 @@ body {
     text-align: right;
     border-radius:10px;
 }
+#txt:active {
+    background-color: #ccc7b9;
+}
+
+#txt:hover {
+    background-color: #ccc7b9;
+}
 
 /* .items button:onmouseclick {
       background: linear-gradient(57deg, #c687b9, #efe4ba);
